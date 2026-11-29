@@ -45,3 +45,9 @@ vehicle_id,component,km_lower,km_upper,date,type,notes
 13,Thermostat housing,199343,,2023-11,Repair,
 13,Starter,232011,,2024-12,Repair,Hard start diagnosis at 218676
 13,PCM,235011,,2026-07,Possible campaign,
+14,Brakes,56607,68199,2022-02,Wear,Front and rear pads and rotors
+14,Alternator,116528,,2023-10,Repair,
+14,Transmission cooler,134182,,2024-11,Repair,Distinct from cooler lines
+14,Transmission service,134182,,2024-11,Maintenance,
+14,Wiper arms,158099,,2025-12,Repair,Campaign relationship unknown
+14,Brakes,170001,,2026-08,Wear,Rear pads
