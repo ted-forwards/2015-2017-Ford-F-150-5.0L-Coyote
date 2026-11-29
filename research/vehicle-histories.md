@@ -15,4 +15,4 @@ Condensed supplied CARFAX evidence; model/engine unverified where indicated. Las
 |11|Red Lariat Sport 501A 5.0|172110|2018–23 dealer service; 2020 plugs/belt/differential/transmission; 2023 collision $7220.67; 2024–25 struts; 2025 axle/seal; 2026 TPMS and PCM.|
 |12|Likely 2016 white XLT, engine unknown|67411|2016 PDI; 2017 brakes checked/oil 8335; 2022 thermostat/coolant and charging check.|
 |13|White XLT SuperCrew 6.5 ft 5.0|235011|2018–23 regular dealer service; brakes, hubs, fuel sensor, arms; 2023 animal collisions; thermostat 199343; hard start 218676; starter 232011; PCM 235011.|
-|14|2016 DeGroote-Hill F-150, engine unverified|170001|2021–26 Northern Ontario dealer service; 2022 four-wheel brakes; alternator 116528; transmission cooler and service 134182; wiper arms 158099; rear pads 170001. Recall status not supplied.|
+|14|2016 brown DeGroote-Hill F-150 SuperCab 4x4, 5.0L V8 confirmed by listing screenshot|170001|2021–26 Northern Ontario dealer service; 2022 four-wheel brakes; alternator 116528; transmission cooler and service 134182; wiper arms 158099; rear pads 170001. 6R80 inferred from model year and engine; flex fuel; recall status not supplied.|
